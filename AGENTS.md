@@ -21,7 +21,7 @@ A real use case built with Solari for the Pinetree SWE intern application: a clo
 
 - [x] Shipped as a demo (verified live run on the Solari Free plan; outputs committed)
 - [x] Parser tests run in CI (`python -m unittest discover -s tests`)
-- [ ] Not a deployed service; it runs locally on demand
+- Not a deployed service; it runs locally on demand
 
 ## Active Issues / Known State
 
